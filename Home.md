@@ -20,4 +20,4 @@ Here I would take you through the installation screenshots of the necessary tool
 
 4) IntelliJ
 
-https://github.com/pavankotas/CS5542BigDataAnalytics/blob/master/Images/INTELLIJ.png
+![](https://github.com/pavankotas/CS5542BigDataAnalytics/blob/master/Images/INTELLIJ.png)
